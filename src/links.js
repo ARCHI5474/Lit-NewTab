@@ -1,0 +1,100 @@
+/** ランチャー（アプリボタン）に表示する厳選リンク集 */
+export const LINK_CATEGORIES = [
+  {
+    name: '検索・AI',
+    links: [
+      { title: 'Google', url: 'https://www.google.com/' },
+      { title: 'Gemini', url: 'https://gemini.google.com/' },
+      { title: 'ChatGPT', url: 'https://chatgpt.com/' },
+      { title: 'Claude', url: 'https://claude.ai/' },
+      { title: 'Perplexity', url: 'https://www.perplexity.ai/' },
+      { title: 'DeepL 翻訳', url: 'https://www.deepl.com/translator' },
+    ],
+  },
+  {
+    name: 'SNS・コミュニケーション',
+    links: [
+      { title: 'X', url: 'https://x.com/' },
+      { title: 'Instagram', url: 'https://www.instagram.com/' },
+      { title: 'Threads', url: 'https://www.threads.net/' },
+      { title: 'Facebook', url: 'https://www.facebook.com/' },
+      { title: 'LINE', url: 'https://line.me/ja/' },
+      { title: 'Discord', url: 'https://discord.com/app' },
+      { title: 'Reddit', url: 'https://www.reddit.com/' },
+      { title: 'TikTok', url: 'https://www.tiktok.com/' },
+      { title: 'note', url: 'https://note.com/' },
+    ],
+  },
+  {
+    name: '動画・音楽',
+    links: [
+      { title: 'YouTube', url: 'https://www.youtube.com/' },
+      { title: 'Netflix', url: 'https://www.netflix.com/' },
+      { title: 'Prime Video', url: 'https://www.amazon.co.jp/gp/video/storefront' },
+      { title: 'TVer', url: 'https://tver.jp/' },
+      { title: 'ABEMA', url: 'https://abema.tv/' },
+      { title: 'ニコニコ', url: 'https://www.nicovideo.jp/' },
+      { title: 'Twitch', url: 'https://www.twitch.tv/' },
+      { title: 'Spotify', url: 'https://open.spotify.com/' },
+      { title: 'YouTube Music', url: 'https://music.youtube.com/' },
+    ],
+  },
+  {
+    name: 'ショッピング',
+    links: [
+      { title: 'Amazon', url: 'https://www.amazon.co.jp/' },
+      { title: '楽天市場', url: 'https://www.rakuten.co.jp/' },
+      { title: 'Yahoo!ショッピング', url: 'https://shopping.yahoo.co.jp/' },
+      { title: 'メルカリ', url: 'https://jp.mercari.com/' },
+      { title: 'ZOZOTOWN', url: 'https://zozo.jp/' },
+      { title: 'ヨドバシ', url: 'https://www.yodobashi.com/' },
+    ],
+  },
+  {
+    name: 'ニュース・情報',
+    links: [
+      { title: 'Yahoo! JAPAN', url: 'https://www.yahoo.co.jp/' },
+      { title: 'Google ニュース', url: 'https://news.google.com/?hl=ja&gl=JP&ceid=JP:ja' },
+      { title: 'NHK', url: 'https://www3.nhk.or.jp/news/' },
+      { title: '日本経済新聞', url: 'https://www.nikkei.com/' },
+      { title: 'Wikipedia', url: 'https://ja.wikipedia.org/' },
+      { title: 'tenki.jp', url: 'https://tenki.jp/' },
+    ],
+  },
+  {
+    name: '仕事・ツール',
+    links: [
+      { title: 'Gmail', url: 'https://mail.google.com/' },
+      { title: 'Google ドライブ', url: 'https://drive.google.com/' },
+      { title: 'カレンダー', url: 'https://calendar.google.com/' },
+      { title: 'Notion', url: 'https://www.notion.so/' },
+      { title: 'Slack', url: 'https://app.slack.com/' },
+      { title: 'Zoom', url: 'https://zoom.us/' },
+      { title: 'Canva', url: 'https://www.canva.com/' },
+      { title: 'Figma', url: 'https://www.figma.com/' },
+      { title: 'Google 翻訳', url: 'https://translate.google.com/' },
+    ],
+  },
+  {
+    name: '開発',
+    links: [
+      { title: 'GitHub', url: 'https://github.com/' },
+      { title: 'Stack Overflow', url: 'https://stackoverflow.com/' },
+      { title: 'MDN', url: 'https://developer.mozilla.org/ja/' },
+      { title: 'Qiita', url: 'https://qiita.com/' },
+      { title: 'Zenn', url: 'https://zenn.dev/' },
+      { title: 'AI Studio', url: 'https://aistudio.google.com/' },
+    ],
+  },
+  {
+    name: '地図・旅行・グルメ',
+    links: [
+      { title: 'Google マップ', url: 'https://maps.google.com/' },
+      { title: '乗換案内', url: 'https://transit.yahoo.co.jp/' },
+      { title: '食べログ', url: 'https://tabelog.com/' },
+      { title: 'じゃらん', url: 'https://www.jalan.net/' },
+      { title: '楽天トラベル', url: 'https://travel.rakuten.co.jp/' },
+      { title: 'Booking.com', url: 'https://www.booking.com/' },
+    ],
+  },
+];
